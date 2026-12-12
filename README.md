@@ -38,6 +38,8 @@ Impeccable is strongest on interfaces that already exist: point it at a page or 
 
 ## How it works
 
+[中文开发指南 · 工程架构、源码导读与实践](docs/ARCHITECTURE.zh-CN.md)
+
 Run `/impeccable init` once per project. It reads your code, asks only what it can't infer (who the product is for, what it needs to do, the constraints), and writes `PRODUCT.md`. Every later command reads it. Run `/impeccable document` to capture your existing visual system in `DESIGN.md`, so changes stay on-brand. [More on context files](https://impeccable.style/docs/context).
 
 Then name a command and a target:
